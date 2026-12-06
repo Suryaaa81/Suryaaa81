@@ -1,42 +1,35 @@
-## Hi there 👋
-# 💫 About Me:
-🔭 Building backend systems and AI-assisted applications<br>🌱 Currently learning system design, backend engineering, and scalable application development<br>👯 Open to collaborating on backend, AI, and open-source projects<br>💬 Ask me about Python, FastAPI, APIs, Docker, and software development<br>⚡ Fun fact: I enjoy transforming ideas into practical and usable software<br>
+<img align="right" src="./portrait.webp" width="136" alt="Illustrated portrait of Surya Kiran Kandukuri">
 
+# Surya Kiran Kandukuri
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/capturedbysurya) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https:/www.linkedin.com/in/kandukurisuryakiran) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:surya56111@gmail.com) 
+**Software Engineering · AI & ML · Class of 2027**
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Suryaaa81&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Suryaaa81&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Suryaaa81&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+Hyderabad, India
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Suryaaa81&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+I build software that turns a workflow into something people can try and verify. My projects cover structured LLM outputs, browser-based risk screening, and responsive web applications.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+[Portfolio](https://surya-portfolio-zeta-seven.vercel.app/) · [Résumé](https://surya-portfolio-zeta-seven.vercel.app/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/kandukurisuryakiran) · [Email](mailto:surya56111@gmail.com)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Suryaaa81&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## Featured projects
 
----
-[![](https://komarev.com/ghpvc/?username=Suryaaa81&icon=0&color=0)](https://visitcount.itsvg.in)
+| Project | What I built | Try it |
+| --- | --- | --- |
+| [StudyPilot AI](https://github.com/Suryaaa81/Studypilot-AI) | React and TypeScript study planner with validated Gemini REST responses, adaptive lessons, scored quizzes, and local progress. | [Python demo](https://studentpilot-ai-kappa.vercel.app/) |
+| [Cyber Risk Intelligence](https://github.com/Suryaaa81/Cyber-Risk-Intelligence) | Next.js and TypeScript app that screens text, CSVs, PDFs, and URL addresses locally, explains its scoring rules, and exports mitigation reports. | [Screening tool](https://cyber-risk-exposure-review.vercel.app/screen) |
+| [ArchGen](https://github.com/Suryaaa81/ArchGen) | AI-assisted architecture workspace with reusable prompt templates and structured outputs. | [Open ArchGen](https://arch-gen-theta.vercel.app/) |
+| [Life Hack Generator](https://github.com/Suryaaa81/Life-Hack-Generator) | Responsive JavaScript app for practical daily suggestions. | [Source](https://github.com/Suryaaa81/Life-Hack-Generator) |
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-<!--
-**Suryaaa81/Suryaaa81** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Skills
 
-Here are some ideas to get you started:
+- **Languages** · Python, JavaScript, TypeScript, SQL, C fundamentals
+- **Software development** · React, Next.js, HTML/CSS, REST API integration, Git, Postman, Vercel
+- **Data and validation** · Pandas, data verification, error analysis, quality audits, procedure-based validation
+- **Computer science** · Data structures and algorithms, OOP, operating systems, DBMS, computer networks
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experience and education
+
+- **AI Data Associate Intern, The AI School (Learning Paths Technologies LLP)** · Jun–Sep 2026. Verified datasets, investigated errors, and supported quality audits for enterprise AI projects.
+- **B.Tech, Computer Science Engineering (AI & ML), Malla Reddy Institute of Technology and Science** · 2023–2027 · CGPA 8.48.
+- **Leadership** · Organizing team member, AgentCon Hyderabad 2025. Team lead, Smart India Hackathon 2023 and 2024. Runner-up, TECHVEDA 2K24.
+
+I’m interested in software engineering, ASIC verification, and hardware–software test infrastructure. I also work on [photography and mobile filmmaking](https://capturedbysurya-portfolio.vercel.app/).
