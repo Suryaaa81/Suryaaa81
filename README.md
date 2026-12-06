@@ -1,4 +1,3 @@
-<img align="right" src="./portrait.webp" width="136" alt="Illustrated portrait of Surya Kiran Kandukuri">
 
 # Surya Kiran Kandukuri
 
